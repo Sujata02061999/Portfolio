@@ -301,7 +301,7 @@ b {
 }
 
 .about-stats .progress-bars .progress-bar .progress-con .progress .css {
-  width: 95%;
+  width: 90%;
 }
 
 .about-stats .progress-bars .progress-bar .progress-con .progress .js {
@@ -309,18 +309,26 @@ b {
 }
 
 .about-stats .progress-bars .progress-bar .progress-con .progress .react {
-  width: 75%;
+  width: 70%;
 }
 
 .about-stats .progress-bars .progress-bar .progress-con .progress .Bootstrap {
   width: 70%;
 }
 
-.about-stats .progress-bars .progress-bar .progress-con .progress .oops {
-  width: 95%;
+.about-stats .progress-bars .progress-bar .progress-con .progress .node {
+  width: 70%;
 }
 
-.about-stats .progress-bars .progress-bar .progress-con .progress .java {
+.about-stats .progress-bars .progress-bar .progress-con .progress .sql {
+  width: 70%;
+}
+
+.about-stats .progress-bars .progress-bar .progress-con .progress .express {
+  width: 70%;
+}
+
+.about-stats .progress-bars .progress-bar .progress-con .progress .oops {
   width: 70%;
 }
 
@@ -977,4 +985,33 @@ b {
   .main-title h2 .bg-text {
     font-size: 4rem;
   }
+}
+
+.submit-btn button.main-btn {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--color-secondary);
+  border-radius: 30px;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+}
+
+.submit-btn button.main-btn:hover {
+  border-color: var(--color-secondary);
+}
+
+.submit-btn button.main-btn .btn-text {
+  color: var(--color-white);
+}
+
+.submit-btn button.main-btn .btn-icon {
+  color: var(--color-white);
+}
+
+.submit-btn button.main-btn:hover .btn-text {
+  color: var(--color-white);
 }
